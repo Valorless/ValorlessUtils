@@ -2,6 +2,9 @@
 # <a href="https://www.spigotmc.org/resources/109586" rel="nofollow"><img src="https://www.spigotmc.org/data/resource_icons/109/109586.jpg" width="70" /></a> ValorlessUtils
 <a href="https://github.com/Valorless/ValorlessUtils" rel="nofollow"><img src="https://img.shields.io/badge/Versions-1.18%20--%2026.2-brightgreen?style=flat" alt="Versions" style="max-width: 100%;"/></a><br>
 
+<a href="https://realisticnode.com/valorless" rel="nofollow"><img src="https://i.gyazo.com/ed5653893da08e35a1deab776016e143.webp" alt="Partner" style="max-width: 100%;"/></a>
+<br>
+
 ValorlessUtils is a library of various utilities, created to make the creation of my other addons easier.
 
 My primary programing language is C#, so the functions will resemble those.
