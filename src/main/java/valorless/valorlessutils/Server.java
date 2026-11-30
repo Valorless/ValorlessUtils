@@ -110,15 +110,11 @@ public class Server {
      */
     public static Version resolveVersion() {
         try {
-            // Log the Bukkit version for debugging
-            Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + Bukkit.getVersion());
-            Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + Bukkit.getBukkitVersion());
-
             String[] split = Bukkit.getBukkitVersion().split("\\.");
-            Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + String.join(", ", split));
+            //Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + String.join(", ", split));
 
             String i = split[0];
-            Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + i);
+            //Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + i);
             int major = Integer.parseInt(i);
             if(major == 1) {
                 // Parse version string (e.g., "1.19.4-R0.1-SNAPSHOT") into enum format
@@ -135,7 +131,7 @@ public class Server {
                 }
                 String v = String.format("%s.%s.%s", major, minor, hotfix);
                 if(hotfix == 0) v = String.format("%s.%s", major, minor);
-                Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + v);
+                //Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + v);
                 return Version.valueOf("v" + v.replace(".", "_"));
             }else{
                 String msg = McToAnsi.convert("Failed to resolve server version, some functions might not work correctly.");

@@ -88,6 +88,9 @@ public final class ValorlessUtils extends JavaPlugin implements Listener {
      */
     public void onLoad() {
         plugin = this;
+        // Log the Bukkit version for debugging
+        Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + Bukkit.getVersion());
+        Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] " + Bukkit.getBukkitVersion());
         version = Server.resolveVersion();
         Logger.getLogger("Minecraft").log(Level.INFO, "[" + ValorlessUtils.plugin.getName() + "] Found " + version.toString());
         lang = new Lang(plugin);
