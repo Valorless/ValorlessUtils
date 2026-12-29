@@ -52,7 +52,7 @@ public class Translator {
      * In-memory cache of translation key → localised string pairs loaded from the
      * active language file.  {@code null} entries indicate a missing or corrupt file.
      */
-    Map<String, String> languageMap = new HashMap<String, String>();
+    public Map<String, String> languageMap = new HashMap<>();
 
 	/**
 	 * Creates a new {@code Translator} and immediately loads translations for the
